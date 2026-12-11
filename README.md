@@ -16,9 +16,8 @@
 <img src="https://github.com/pinakikundu/pinakikundu/blob/main/Logos/ace.png" alt="Aviatrix" width="50" height="50"/>
 </p>
 
-- 🔭 I’m currently working on : My GitHub Organization [Terrazure](https://github.com/Terrazure)
-- 🌱 I’m currently learning : [Terratest](https://terratest.gruntwork.io/docs/#getting-started) 
-- 🤔 I’m looking for help with : Build a automation portal using [React](https://reactjs.org/)
+- 🔭 I’m currently working on : [Terrafactory](https://www.terrafactory.xyz/)
+- :octocat: My GitHub Organization [Terrazure](https://github.com/Terrazure)
 - 💬 Ask me about : Azure | Azure DevOps | DevOps | Terraform.
 - 📫 How to reach me : https://pinakis.co.in/contact.php
 - ⚡ Fun fact : ...
